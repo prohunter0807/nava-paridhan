@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Jompers",
+    "price": 779,
+    "originalPrice": 5199,
+    "image": "https://assets.myntassets.com/dpr_2,q_60,w_210,c_limit,fl_progressive/assets/images/28932986/2024/4/15/de378498-9247-45b8-81a5-c309cc0fc5721713166779195JompersMenEthnicMotifsPathaniKurta1.jpg",
+    "rating": 4.627873575782506,
+    "category": "Kurtas",
+    "website": "Myntra Ethnic",
+    "id": 1,
+    "localImage": "/products/1.jpg",
+    "brand": "Nava Paridhan",
+    "reviews": 545,
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL",
+      "Free Size"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Navy Blue",
+      "Maroon",
+      "Saffron",
+      "Dark Green"
+    ],
+    "description": "Jompers. Authentic Hindu religious and spiritual wear from Myntra Ethnic. Premium quality, perfect for devotees and temple visits.",
+    "features": [
+      "Premium quality fabric",
+      "Authentic spiritual design",
+      "Comfortable all-day wear",
+      "Vibrant colors",
+      "Perfect for devotion",
+      "Express your faith"
+    ]
+  }
+]

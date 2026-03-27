@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Test Auth APIs</title>
+  <style>
+    body { font-family: Arial; padding: 20px; max-width: 800px; margin: 0 auto; }
+    button { padding: 10px 20px; margin: 10px 0; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 4px; }
+    button:hover { background: #0056b3; }
+    pre { background: #f4f4f4; padding: 15px; border-radius: 4px; overflow-x: auto; }
+    input, textarea { width: 100%; padding: 8px; margin: 5px 0; }
+    .section { margin: 30px 0; padding: 20px; border: 1px solid #ddd; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <h1>🧪 Nava Paridhan - Auth API Tester</h1>
+
+  <!-- REGISTER -->
+  <div class="section">
+    <h2>1. Register New User</h2>
+    <input type="text" id="regName" placeholder="Name" value="Test User">
+    <input type="email" id="regEmail" placeholder="Email" value="test@example.com">
+    <input type="password" id="regPassword" placeholder="Password" value="Test123456">
+    <input type="text" id="regPhone" placeholder="Phone" value="+91-9876543210">
+    <button onclick="register()">Register</button>
+    <pre id="regResponse">Response will appear here...</pre>
+  </div>
+
+  <!-- LOGIN -->
+  <div class="section">
+    <h2>2. Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email" value="test@example.com">
+    <input type="password" id="loginPassword" placeholder="Password" value="Test123456">
+    <button onclick="login()">Login</button>
+    <pre id="loginResponse">Response will appear here...</pre>
+  </div>
+
+  <!-- GET PROFILE -->
+  <div class="section">
+    <h2>3. Get Profile (Protected)</h2>
+    <input type="text" id="token" placeholder="Paste token here from login/register">
+    <button onclick="getProfile()">Get My Profile</button>
+    <pre id="profileResponse">Response will appear here...</pre>
+  </div>
+
+  <script>
+    const API_URL = 'http://localhost:5000/api/auth';
+
+    async function register() {
+      try {
+        const response = await fetch(`${API_URL}/register`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: document.getElementById('regName').value,
+            email: document.getElementById('regEmail').value,
+            password: document.getElementById('regPassword').value,
+            phone: document.getElementById('regPhone').value
+          })
+        });
+        const data = await response.json();
+        document.getElementById('regResponse').textContent = JSON.stringify(data, null, 2);
+        if (data.token) {
+          document.getElementById('token').value = data.token;
+          alert('✅ Registered! Token saved for profile test.');
+        }
+      } catch (error) {
+        document.getElementById('regResponse').textContent = 'Error: ' + error.message;
+      }
+    }
+
+    async function login() {
+      try {
+        const response = await fetch(`${API_URL}/login`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email: document.getElementById('loginEmail').value,
+            password: document.getElementById('loginPassword').value
+          })
+        });
+        const data = await response.json();
+        document.getElementById('loginResponse').textContent = JSON.stringify(data, null, 2);
+        if (data.token) {
+          document.getElementById('token').value = data.token;
+          alert('✅ Logged in! Token saved for profile test.');
+        }
+      } catch (error) {
+        document.getElementById('loginResponse').textContent = 'Error: ' + error.message;
+      }
+    }
+
+    async function getProfile() {
+      try {
+        const token = document.getElementById('token').value;
+        if (!token) {
+          alert('⚠️ Please login or register first to get a token!');
+          return;
+        }
+        const response = await fetch(`${API_URL}/me`, {
+          method: 'GET',
+          headers: { 
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${token}`
+          }
+        });
+        const data = await response.json();
+        document.getElementById('profileResponse').textContent = JSON.stringify(data, null, 2);
+      } catch (error) {
+        document.getElementById('profileResponse').textContent = 'Error: ' + error.message;
+      }
+    }
+  </script>
+</body>
+</html>

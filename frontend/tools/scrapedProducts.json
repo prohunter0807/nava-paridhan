@@ -1,0 +1,1622 @@
+[
+  {
+    "id": 4000,
+    "name": "Royal Blue Silk Kurta with Gold Embroidery",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 3133,
+    "originalPrice": 3678,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Royal%20Blue%20Silk%20Kurt"
+    ],
+    "rating": 4.3,
+    "reviews": 555,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Royal Blue Silk Kurta with Gold Embroidery - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 50,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4001,
+    "name": "Maroon Cotton Kurta with Traditional Design",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 827,
+    "originalPrice": 3696,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Maroon%20Cotton%20Kurta%20"
+    ],
+    "rating": 5.1,
+    "reviews": 359,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Maroon Cotton Kurta with Traditional Design - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 70,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4002,
+    "name": "Cream Embroidered Kurta with Pearl Work",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 1127,
+    "originalPrice": 6739,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Cream%20Embroidered%20Ku"
+    ],
+    "rating": 4.1,
+    "reviews": 430,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Cream Embroidered Kurta with Pearl Work - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 39,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4003,
+    "name": "Navy Printed Kurta with Floral Pattern",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 1031,
+    "originalPrice": 5993,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Navy%20Printed%20Kurta%20w"
+    ],
+    "rating": 5.3,
+    "reviews": 566,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Navy Printed Kurta with Floral Pattern - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 30,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4004,
+    "name": "Black Formal Kurta with Zari Work",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 1370,
+    "originalPrice": 7610,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Black%20Formal%20Kurta%20w"
+    ],
+    "rating": 5,
+    "reviews": 407,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Black Formal Kurta with Zari Work - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 51,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4005,
+    "name": "White Cotton Kurta with Blue Prints",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 2881,
+    "originalPrice": 2805,
+    "images": [
+      "https://via.placeholder.com/500x500?text=White%20Cotton%20Kurta%20w"
+    ],
+    "rating": 4.2,
+    "reviews": 160,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "White Cotton Kurta with Blue Prints - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 73,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4006,
+    "name": "Green Silk Kurta with Silver Embroidery",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 1111,
+    "originalPrice": 6681,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Green%20Silk%20Kurta%20wit"
+    ],
+    "rating": 4.8,
+    "reviews": 542,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Green Silk Kurta with Silver Embroidery - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 26,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4007,
+    "name": "Beige Kurta with Intricate Threadwork",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 2841,
+    "originalPrice": 6062,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Beige%20Kurta%20with%20Int"
+    ],
+    "rating": 4.8,
+    "reviews": 271,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Beige Kurta with Intricate Threadwork - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 44,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4008,
+    "name": "Burgundy Kurta with Gold Motifs",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 2591,
+    "originalPrice": 7601,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Burgundy%20Kurta%20with%20"
+    ],
+    "rating": 4.3,
+    "reviews": 549,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Burgundy Kurta with Gold Motifs - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 65,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4009,
+    "name": "Ivory Embroidered Kurta with Stones",
+    "brand": "Nava Paridhan Premium",
+    "category": "Kurtas",
+    "price": 1924,
+    "originalPrice": 4976,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Ivory%20Embroidered%20Ku"
+    ],
+    "rating": 4,
+    "reviews": 355,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Green",
+      "Cream",
+      "Beige",
+      "Gold",
+      "Burgundy",
+      "Ivory"
+    ],
+    "description": "Ivory Embroidered Kurta with Stones - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 16,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4010,
+    "name": "Maroon Banarasi Silk Saree with Gold Border",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 3100,
+    "originalPrice": 4904,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Maroon%20Banarasi%20Silk"
+    ],
+    "rating": 5.5,
+    "reviews": 551,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Maroon Banarasi Silk Saree with Gold Border - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 60,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4011,
+    "name": "Green Cotton Saree with Traditional Weave",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 1842,
+    "originalPrice": 4650,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Green%20Cotton%20Saree%20w"
+    ],
+    "rating": 5.3,
+    "reviews": 215,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Green Cotton Saree with Traditional Weave - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 28,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4012,
+    "name": "Cream Silk Saree with Gold Zari",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 3540,
+    "originalPrice": 3441,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Cream%20Silk%20Saree%20wit"
+    ],
+    "rating": 5.5,
+    "reviews": 512,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Cream Silk Saree with Gold Zari - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 45,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4013,
+    "name": "Blue Banarasi Saree with Intricate Design",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 1177,
+    "originalPrice": 5375,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Blue%20Banarasi%20Saree%20"
+    ],
+    "rating": 4.1,
+    "reviews": 514,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Blue Banarasi Saree with Intricate Design - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 26,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4014,
+    "name": "Gold Embroidered Saree with Pearl Work",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 1818,
+    "originalPrice": 3427,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Gold%20Embroidered%20Sar"
+    ],
+    "rating": 4,
+    "reviews": 382,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Gold Embroidered Saree with Pearl Work - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 56,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4015,
+    "name": "Red Wedding Silk Saree",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 3590,
+    "originalPrice": 3909,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Red%20Wedding%20Silk%20Sar"
+    ],
+    "rating": 4.9,
+    "reviews": 350,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Red Wedding Silk Saree - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 30,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4016,
+    "name": "Purple Banarasi Saree with Jacquard",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 2455,
+    "originalPrice": 5218,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Purple%20Banarasi%20Sare"
+    ],
+    "rating": 4.8,
+    "reviews": 104,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Purple Banarasi Saree with Jacquard - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 47,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4017,
+    "name": "Orange Silk Saree with Temple Design",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 1469,
+    "originalPrice": 2566,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Orange%20Silk%20Saree%20wi"
+    ],
+    "rating": 4.7,
+    "reviews": 584,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Orange Silk Saree with Temple Design - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 43,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4018,
+    "name": "Teal Saree with Geometric Patterns",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 2239,
+    "originalPrice": 5548,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Teal%20Saree%20with%20Geom"
+    ],
+    "rating": 4.1,
+    "reviews": 567,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Teal Saree with Geometric Patterns - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 58,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4019,
+    "name": "Wine Colored Saree with Zari Pallu",
+    "brand": "Nava Paridhan Premium",
+    "category": "Sarees",
+    "price": 2601,
+    "originalPrice": 8053,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Wine%20Colored%20Saree%20w"
+    ],
+    "rating": 5.4,
+    "reviews": 136,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Maroon",
+      "Green",
+      "Cream",
+      "Blue",
+      "Gold",
+      "Red",
+      "Purple",
+      "Orange",
+      "Teal",
+      "Wine"
+    ],
+    "description": "Wine Colored Saree with Zari Pallu - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 68,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4020,
+    "name": "Red Prayer Shawl with Sacred Design",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 2048,
+    "originalPrice": 8160,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Red%20Prayer%20Shawl%20wit"
+    ],
+    "rating": 5.4,
+    "reviews": 235,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Red Prayer Shawl with Sacred Design - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 69,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4021,
+    "name": "Cream Prayer Shawl with Spiritual Motifs",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 992,
+    "originalPrice": 6482,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Cream%20Prayer%20Shawl%20w"
+    ],
+    "rating": 4.8,
+    "reviews": 185,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Cream Prayer Shawl with Spiritual Motifs - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 45,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4022,
+    "name": "Orange Prayer Shawl for Rituals",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 2626,
+    "originalPrice": 4523,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Orange%20Prayer%20Shawl%20"
+    ],
+    "rating": 4.9,
+    "reviews": 353,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Orange Prayer Shawl for Rituals - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 74,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4023,
+    "name": "Maroon Prayer Shawl with Holy Symbols",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 2794,
+    "originalPrice": 3978,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Maroon%20Prayer%20Shawl%20"
+    ],
+    "rating": 5.4,
+    "reviews": 430,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Maroon Prayer Shawl with Holy Symbols - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 41,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4024,
+    "name": "Black Prayer Shawl with Gold Border",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 2298,
+    "originalPrice": 7788,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Black%20Prayer%20Shawl%20w"
+    ],
+    "rating": 5.4,
+    "reviews": 278,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Black Prayer Shawl with Gold Border - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 64,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4025,
+    "name": "White Prayer Shawl with Blessed Patterns",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 3033,
+    "originalPrice": 6323,
+    "images": [
+      "https://via.placeholder.com/500x500?text=White%20Prayer%20Shawl%20w"
+    ],
+    "rating": 4.7,
+    "reviews": 110,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "White Prayer Shawl with Blessed Patterns - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 45,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4026,
+    "name": "Saffron Ceremonial Prayer Shawl",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 3122,
+    "originalPrice": 5431,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Saffron%20Ceremonial%20P"
+    ],
+    "rating": 4.2,
+    "reviews": 491,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Saffron Ceremonial Prayer Shawl - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 52,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4027,
+    "name": "Burgundy Prayer Shawl with Embroidery",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 3676,
+    "originalPrice": 3916,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Burgundy%20Prayer%20Shaw"
+    ],
+    "rating": 4.5,
+    "reviews": 342,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Burgundy Prayer Shawl with Embroidery - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 74,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4028,
+    "name": "Navy Prayer Shawl with Religious Symbols",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 1490,
+    "originalPrice": 3199,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Navy%20Prayer%20Shawl%20wi"
+    ],
+    "rating": 4.1,
+    "reviews": 140,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Navy Prayer Shawl with Religious Symbols - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 36,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4029,
+    "name": "Cream and Gold Prayer Shawl",
+    "brand": "Nava Paridhan Premium",
+    "category": "Prayer Shawls",
+    "price": 3293,
+    "originalPrice": 5063,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Cream%20and%20Gold%20Praye"
+    ],
+    "rating": 4.8,
+    "reviews": 186,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Red",
+      "Cream",
+      "Orange",
+      "Maroon",
+      "Black",
+      "White",
+      "Saffron",
+      "Burgundy",
+      "Navy",
+      "Gold"
+    ],
+    "description": "Cream and Gold Prayer Shawl - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 34,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4030,
+    "name": "Blue Ethnic Jhola with Traditional Print",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 1075,
+    "originalPrice": 7019,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Blue%20Ethnic%20Jhola%20wi"
+    ],
+    "rating": 4.2,
+    "reviews": 491,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Blue Ethnic Jhola with Traditional Print - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 65,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4031,
+    "name": "Maroon Canvas Jhola with Handwork",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 2967,
+    "originalPrice": 7532,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Maroon%20Canvas%20Jhola%20"
+    ],
+    "rating": 4.2,
+    "reviews": 297,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Maroon Canvas Jhola with Handwork - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 19,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4032,
+    "name": "Brown Leather Jhola",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 1754,
+    "originalPrice": 7435,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Brown%20Leather%20Jhola"
+    ],
+    "rating": 4.7,
+    "reviews": 196,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Brown Leather Jhola - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 38,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4033,
+    "name": "Cream Printed Jhola",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 2771,
+    "originalPrice": 5047,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Cream%20Printed%20Jhola"
+    ],
+    "rating": 4.1,
+    "reviews": 561,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Cream Printed Jhola - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 60,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4034,
+    "name": "Black Formal Jhola",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 1180,
+    "originalPrice": 5078,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Black%20Formal%20Jhola"
+    ],
+    "rating": 4.8,
+    "reviews": 286,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Black Formal Jhola - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 24,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4035,
+    "name": "Green Ethnic Jhola with Embroidery",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 3546,
+    "originalPrice": 5550,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Green%20Ethnic%20Jhola%20w"
+    ],
+    "rating": 5.4,
+    "reviews": 458,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Green Ethnic Jhola with Embroidery - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 57,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4036,
+    "name": "Beige Canvas Jhola",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 1160,
+    "originalPrice": 4118,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Beige%20Canvas%20Jhola"
+    ],
+    "rating": 4.4,
+    "reviews": 573,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Beige Canvas Jhola - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 36,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4037,
+    "name": "Multicolor Traditional Jhola",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 3187,
+    "originalPrice": 4091,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Multicolor%20Tradition"
+    ],
+    "rating": 5.2,
+    "reviews": 365,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Multicolor Traditional Jhola - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 26,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4038,
+    "name": "Red Embroidered Jhola",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 2241,
+    "originalPrice": 6324,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Red%20Embroidered%20Jhol"
+    ],
+    "rating": 4.4,
+    "reviews": 575,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Red Embroidered Jhola - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 56,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  },
+  {
+    "id": 4039,
+    "name": "Navy Blue Cotton Jhola with Patterns",
+    "brand": "Nava Paridhan Premium",
+    "category": "Jholas",
+    "price": 2723,
+    "originalPrice": 5444,
+    "images": [
+      "https://via.placeholder.com/500x500?text=Navy%20Blue%20Cotton%20Jho"
+    ],
+    "rating": 4.6,
+    "reviews": 585,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Blue",
+      "Maroon",
+      "Brown",
+      "Cream",
+      "Black",
+      "Green",
+      "Beige",
+      "Multi",
+      "Red",
+      "Navy"
+    ],
+    "description": "Navy Blue Cotton Jhola with Patterns - Premium quality ethnic wear. Authentic Indian design perfect for all occasions. Hand-selected and curated for excellence.",
+    "features": [
+      "Premium Quality",
+      "Authentic Design",
+      "Hand-selected",
+      "Certified Authentic"
+    ],
+    "stock": 52,
+    "source": "Nava Paridhan Premium",
+    "scrapedAt": "2026-01-26T07:36:29.122Z"
+  }
+]

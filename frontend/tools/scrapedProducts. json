@@ -1,0 +1,717 @@
+[
+  {
+    "id": 1000,
+    "name": "Royal Blue Silk Kurta",
+    "brand": "Nava Paridhan",
+    "category": "Kurtas",
+    "price": 1374,
+    "originalPrice": 2483,
+    "images": [
+      "/products/product-1001.jpg"
+    ],
+    "rating": 3.5,
+    "reviews": 187,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Royal Blue Silk Kurta - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 43
+  },
+  {
+    "id": 1001,
+    "name": "Maroon Cotton Kurta",
+    "brand": "Nava Paridhan",
+    "category": "Kurtas",
+    "price": 1698,
+    "originalPrice": 4193,
+    "images": [
+      "/products/product-1002.jpg"
+    ],
+    "rating": 3.5,
+    "reviews": 229,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Maroon Cotton Kurta - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 50
+  },
+  {
+    "id": 1002,
+    "name": "Cream Embroidered Kurta",
+    "brand": "Nava Paridhan",
+    "category": "Kurtas",
+    "price": 808,
+    "originalPrice": 4472,
+    "images": [
+      "/products/product-1003.jpg"
+    ],
+    "rating": 3.8,
+    "reviews": 65,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Cream Embroidered Kurta - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 39
+  },
+  {
+    "id": 1003,
+    "name": "Navy Printed Kurta",
+    "brand": "Nava Paridhan",
+    "category": "Kurtas",
+    "price": 1355,
+    "originalPrice": 4521,
+    "images": [
+      "/products/product-1004.jpg"
+    ],
+    "rating": 4,
+    "reviews": 164,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Navy Printed Kurta - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 15
+  },
+  {
+    "id": 1004,
+    "name": "Black Formal Kurta",
+    "brand": "Nava Paridhan",
+    "category": "Kurtas",
+    "price": 1972,
+    "originalPrice": 3674,
+    "images": [
+      "/products/product-1005.jpg"
+    ],
+    "rating": 4.2,
+    "reviews": 172,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Black Formal Kurta - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 40
+  },
+  {
+    "id": 1005,
+    "name": "Maroon Silk Saree",
+    "brand": "Nava Paridhan",
+    "category": "Sarees",
+    "price": 2708,
+    "originalPrice": 4882,
+    "images": [
+      "/products/product-1006.jpg"
+    ],
+    "rating": 4.7,
+    "reviews": 251,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Maroon Silk Saree - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 34
+  },
+  {
+    "id": 1006,
+    "name": "Green Cotton Saree",
+    "brand": "Nava Paridhan",
+    "category": "Sarees",
+    "price": 2245,
+    "originalPrice": 4998,
+    "images": [
+      "/products/product-1007.jpg"
+    ],
+    "rating": 4.7,
+    "reviews": 191,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Green Cotton Saree - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 37
+  },
+  {
+    "id": 1007,
+    "name": "Cream Zari Saree",
+    "brand": "Nava Paridhan",
+    "category": "Sarees",
+    "price": 1368,
+    "originalPrice": 1679,
+    "images": [
+      "/products/product-1008.jpg"
+    ],
+    "rating": 4.9,
+    "reviews": 319,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Cream Zari Saree - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 20
+  },
+  {
+    "id": 1008,
+    "name": "Blue Banarasi Saree",
+    "brand": "Nava Paridhan",
+    "category": "Sarees",
+    "price": 2784,
+    "originalPrice": 1847,
+    "images": [
+      "/products/product-1009.jpg"
+    ],
+    "rating": 4.9,
+    "reviews": 101,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Blue Banarasi Saree - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 51
+  },
+  {
+    "id": 1009,
+    "name": "Gold Embroidered Saree",
+    "brand": "Nava Paridhan",
+    "category": "Sarees",
+    "price": 2536,
+    "originalPrice": 1650,
+    "images": [
+      "/products/product-1010.jpg"
+    ],
+    "rating": 4,
+    "reviews": 340,
+    "sizes": [
+      "Free Size"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Gold Embroidered Saree - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 19
+  },
+  {
+    "id": 1010,
+    "name": "Red Prayer Shawl",
+    "brand": "Nava Paridhan",
+    "category": "Prayer Shawls",
+    "price": 2728,
+    "originalPrice": 3045,
+    "images": [
+      "/products/product-1011.jpg"
+    ],
+    "rating": 4.8,
+    "reviews": 102,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Red Prayer Shawl - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 24
+  },
+  {
+    "id": 1011,
+    "name": "Cream Prayer Shawl",
+    "brand": "Nava Paridhan",
+    "category": "Prayer Shawls",
+    "price": 2782,
+    "originalPrice": 2730,
+    "images": [
+      "/products/product-1012.jpg"
+    ],
+    "rating": 4,
+    "reviews": 105,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Cream Prayer Shawl - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 50
+  },
+  {
+    "id": 1012,
+    "name": "Orange Prayer Shawl",
+    "brand": "Nava Paridhan",
+    "category": "Prayer Shawls",
+    "price": 2103,
+    "originalPrice": 1790,
+    "images": [
+      "/products/product-1013.jpg"
+    ],
+    "rating": 4,
+    "reviews": 341,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Orange Prayer Shawl - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 38
+  },
+  {
+    "id": 1013,
+    "name": "Maroon Prayer Shawl",
+    "brand": "Nava Paridhan",
+    "category": "Prayer Shawls",
+    "price": 2383,
+    "originalPrice": 2315,
+    "images": [
+      "/products/product-1014.jpg"
+    ],
+    "rating": 4.2,
+    "reviews": 291,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Maroon Prayer Shawl - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 46
+  },
+  {
+    "id": 1014,
+    "name": "Black Prayer Shawl",
+    "brand": "Nava Paridhan",
+    "category": "Prayer Shawls",
+    "price": 1096,
+    "originalPrice": 5404,
+    "images": [
+      "/products/product-1015.jpg"
+    ],
+    "rating": 4.2,
+    "reviews": 263,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Black Prayer Shawl - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 36
+  },
+  {
+    "id": 1015,
+    "name": "Blue Ethnic Jhola",
+    "brand": "Nava Paridhan",
+    "category": "Jholas",
+    "price": 1408,
+    "originalPrice": 4536,
+    "images": [
+      "/products/product-1016.jpg"
+    ],
+    "rating": 4.8,
+    "reviews": 304,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Blue Ethnic Jhola - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 46
+  },
+  {
+    "id": 1016,
+    "name": "Maroon Canvas Jhola",
+    "brand": "Nava Paridhan",
+    "category": "Jholas",
+    "price": 2126,
+    "originalPrice": 3541,
+    "images": [
+      "/products/product-1017.jpg"
+    ],
+    "rating": 4,
+    "reviews": 214,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Maroon Canvas Jhola - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 31
+  },
+  {
+    "id": 1017,
+    "name": "Brown Leather Jhola",
+    "brand": "Nava Paridhan",
+    "category": "Jholas",
+    "price": 899,
+    "originalPrice": 4986,
+    "images": [
+      "/products/product-1018.jpg"
+    ],
+    "rating": 4.8,
+    "reviews": 58,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Brown Leather Jhola - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 59
+  },
+  {
+    "id": 1018,
+    "name": "Cream Printed Jhola",
+    "brand": "Nava Paridhan",
+    "category": "Jholas",
+    "price": 2434,
+    "originalPrice": 3682,
+    "images": [
+      "/products/product-1019.jpg"
+    ],
+    "rating": 4,
+    "reviews": 140,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Cream Printed Jhola - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 47
+  },
+  {
+    "id": 1019,
+    "name": "Black Formal Jhola",
+    "brand": "Nava Paridhan",
+    "category": "Jholas",
+    "price": 1570,
+    "originalPrice": 2498,
+    "images": [
+      "/products/product-1020.jpg"
+    ],
+    "rating": 4.7,
+    "reviews": 318,
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Navy Blue",
+      "Maroon",
+      "Black",
+      "White",
+      "Cream",
+      "Beige"
+    ],
+    "description": "Black Formal Jhola - Authentic Indian ethnic wear. Perfect for casual and formal occasions. Made from premium quality fabric with traditional designs.",
+    "features": [
+      "Premium Fabric",
+      "Handmade Design",
+      "Comfortable Fit",
+      "Easy Care"
+    ],
+    "stock": 12
+  }
+]
